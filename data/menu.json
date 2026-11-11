@@ -417,7 +417,7 @@
               "name": "Gazpacho de Remolacha",
               "description": "Crema fría de remolacha con tomate, pepino y un toque de limón; fresca, ligera y de sabor delicadamente dulce.",
               "price": "$1.50",
-              "visible": true,
+              "visible": false,
               "order": 3
             }
           ]
@@ -524,7 +524,7 @@
               "name": "Potito Ibérico",
               "description": "Cremoso puré de patata con jamón ibérico, huevo suave y un toque de aceite de oliva, servido en un pequeño potito lleno de sabor.",
               "price": "$9.00",
-              "visible": true,
+              "visible": false,
               "order": 1
             },
             {
@@ -532,7 +532,7 @@
               "name": "Chorizo Español al Vino Tinto",
               "description": "Chorizo español cocinado lentamente en una salsa profunda y aromática de vino tinto.",
               "price": "$6.00",
-              "visible": true,
+              "visible": false,
               "order": 2
             }
           ]
