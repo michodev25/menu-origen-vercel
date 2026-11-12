@@ -737,7 +737,7 @@
             {
               "id": "platos-principales-especiales-de-la-casa-el-consentido-origen",
               "name": "El Consentido Origen",
-              "description": "...",
+              "description": "¿Le gustaría saber más sobre este plato? Nuestro equipo le atenderá con gusto.",
               "price": "$15.00",
               "visible": true,
               "order": 0
@@ -745,7 +745,7 @@
             {
               "id": "platos-principales-especiales-de-la-casa-mier-mal-y-candela",
               "name": "Miel Mar y Candela",
-              "description": "...",
+              "description": "¿Le gustaría saber más sobre este plato? Nuestro equipo le atenderá con gusto.",
               "price": "$14.00",
               "visible": true,
               "order": 1
@@ -753,7 +753,7 @@
             {
               "id": "platos-principales-especiales-de-la-casa-octavo-pescado",
               "name": "Octavo Pecado",
-              "description": "...",
+              "description": "¿Le gustaría saber más sobre este plato? Nuestro equipo le atenderá con gusto.",
               "price": "$14.00",
               "visible": true,
               "order": 2
