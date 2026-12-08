@@ -398,8 +398,8 @@
             },
             {
               "id": "entrantes-vegetariano-y-fresco-pan-tostado-con-tomate",
-              "name": "Pan Tostado con Tomate",
-              "description": "Pan crujiente con tomate fresco triturado, aceite de oliva virgen extra y un toque de sal marina.",
+              "name": "Pa amb tomàquet y hummus",
+              "description": "Pan crujiente con tomate fresco triturado, aceite de oliva virgen extra, ajo y hummus.",
               "price": "$3.00",
               "visible": true,
               "order": 1
@@ -442,7 +442,7 @@
               "name": "Ensalada Argentina de Steak",
               "description": "Ensalada de carne argentina con queso azul y vinagreta Origen; intensa, fresca y refinada.",
               "price": "$12.00",
-              "visible": true,
+              "visible": false,
               "order": 1
             },
             {
@@ -468,6 +468,22 @@
               "price": "$6.00",
               "visible": true,
               "order": 4
+            },
+            {
+              "id": "entrantes-quesos-y-ensaladas-ensalada-mauro",
+              "name": "Ensalada Mauro",
+              "description": "Mix de vegetales del día, aceite de oliva, costrones de pan, bacon, huevo cocido y mayonesa de berenjena ahumada.",
+              "price": "$8.00",
+              "visible": true,
+              "order": 5
+            },
+            {
+              "id": "entrantes-quesos-y-ensaladas-provolito",
+              "name": "Provolito",
+              "description": "Dados fritos de queso provolone y mermelada de tomate.",
+              "price": "$8.00",
+              "visible": true,
+              "order": 6
             }
           ]
         },
@@ -591,6 +607,14 @@
               "price": "$16.00",
               "visible": true,
               "order": 5
+            },
+            {
+              "id": "entrantes-carnes-steak-tartar",
+              "name": "Steak Tartar",
+              "description": "Carne premium cortada a cuchillo, cebolla, alcaparras, mostaza de Dijon, yema de huevo y aceite de oliva, acompañada de pepinos encurtidos.",
+              "price": "$12.00",
+              "visible": true,
+              "order": 6
             }
           ]
         }
@@ -724,6 +748,14 @@
               "price": "$12.00",
               "visible": true,
               "order": 0
+            },
+            {
+              "id": "platos-principales-pescados-y-mariscos-pesca-azul-en-salsa-bilbaina",
+              "name": "Pesca Azul en Salsa Bilbaína",
+              "description": "Filete de pesca azul fresca con una crema de zanahoria y salsa bilbaína.",
+              "price": "$12.00",
+              "visible": true,
+              "order": 1
             }
           ]
         },
@@ -776,6 +808,23 @@
               "order": 0
             }
           ]
+        },
+        {
+          "id": "platos-principales-risottos",
+          "name": "Risottos",
+          "showHeading": true,
+          "visible": true,
+          "order": 5,
+          "dishes": [
+            {
+              "id": "platos-principales-risottos-risotto-nero-di-sepia",
+              "name": "Risotto Nero di Sepia",
+              "description": "Arroz cremoso cocido en caldo de langosta y tinta de sepia.",
+              "price": "$12.00",
+              "visible": true,
+              "order": 0
+            }
+          ]
         }
       ]
     },
@@ -805,7 +854,7 @@
               "name": "Tiramisú Deconstruido",
               "description": "Tiramisú elegante deconstruido con crema suave de mascarpone, bizcocho impregnado de espresso, cacao fino y notas de chocolate, reinterpretando el clásico italiano de forma moderna y refinada.",
               "price": "$5.00",
-              "visible": true,
+              "visible": false,
               "order": 1
             },
             {
@@ -823,6 +872,22 @@
               "price": "$5.00",
               "visible": true,
               "order": 3
+            },
+            {
+              "id": "postres-postres-flan",
+              "name": "Flan",
+              "description": "¿Le gustaría saber más sobre este plato? Nuestro equipo le atenderá con gusto.",
+              "price": "$3.00",
+              "visible": true,
+              "order": 4
+            },
+            {
+              "id": "postres-postres-creme-brulee",
+              "name": "Crème Brûlée",
+              "description": "¿Le gustaría saber más sobre este plato? Nuestro equipo le atenderá con gusto.",
+              "price": "$3.00",
+              "visible": true,
+              "order": 5
             }
           ]
         }
